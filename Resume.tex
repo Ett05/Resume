@@ -155,11 +155,11 @@
 \resumeItemListEnd
 
 \resumeProjectHeading
-{\textbf{\href{https://github.com/Ett05/sde_app}{SDE Canvas}} $|$ \emph{Next.js, TypeScript, React Flow, Ollama, Docker}}{}
+{\textbf{\href{https://github.com/Ett05/functional_ml}{FunctionalML}} $|$ \emph{Haskell, C99, ARM64 NEON, Clang, FFI}}{}
 \resumeItemListStart
-\resumeItem{Built a system design practice platform with a collaborative whiteboard and \textbf{LLM-graded test mode}.}
-\resumeItem{Engineered \textbf{topology-aware node analysis} by traversing upstream/downstream graph dependencies and injecting the full context chain into the LLM before inference.}
-\resumeItem{Designed an \textbf{agentic architecture generation pipeline} using structured tool-use output to autonomously construct system diagrams from natural language prompts.}
+\resumeItem{Engineered a purely functional ML and autograd library in \textbf{Haskell} with forward-mode dual numbers, reverse-mode \texttt{TapeM} DAG backpropagation, and compile-time shape-safe \textbf{DataKinds/GADTs} tensors.}
+\resumeItem{Built an EDSL-to-\textbf{C99/ARM64 NEON} kernel compiler (\texttt{clang -O3}) with zero-copy \texttt{ForeignPtr} FFI and lock-free 8-thread parallelism, beating \texttt{torch.compile} by \textbf{1.8x--6.1x} on \texttt{vmap(valueAndGrad)}.}
+\resumeItem{Compiled an end-to-end \textbf{TinyGPT Transformer} (RMSNorm, Causal MHA, KV-Cache, fused NEON AdamW) to C99/Accelerate, matching PyTorch autograd across 111K parameters (\textbf{2.98e-8 max diff}).}
 \resumeItemListEnd
 \resumeSubHeadingListEnd
 
@@ -167,7 +167,7 @@
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Languages}{: Python, Java, C++, C, SQL, JavaScript, TypeScript, R, HTML/CSS} \\
+     \textbf{Languages}{: Python, Haskell, C, C++, Java, SQL, JavaScript, TypeScript, R, HTML/CSS} \\
      \textbf{Frameworks/Libraries}{: PyTorch, Triton, CUDA, React, Next.js, Django, DRF, Flask, FastAPI, Node.js, TailwindCSS, Pandas, NumPy, Matplotlib, LangChain, LangGraph, PostgreSQL, MongoDB} \\
      \textbf{Tools \& Platforms}{: Git, GitHub, Postman, Bash, Docker, Kubernetes, AWS, GCP} \\
     }}
