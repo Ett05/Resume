@@ -118,18 +118,18 @@
 {Software Engineer Intern}{May 2026 -- Aug. 2026}
 {Asana}{Vancouver, BC}
 \resumeItemListStart
-\resumeItem{Drove a projected \textbf{\$1.5M annual revenue win} across Asana's upgrade and checkout funnels by overhauling legacy billing pathways and streamlining conversion flows.}
+\resumeItem{Overhauled legacy billing pathways and checkout routing across two product domains in \textbf{React/TypeScript}, driving a projected \textbf{\$1.5M annual revenue lift}.}
 \resumeItem{Architected a reusable \textbf{purchase-flow framework in React/TypeScript}, replacing duplicated eligibility, pricing, and routing logic across multiple product surfaces with a single shared API.}
-\resumeItem{Built an installable \textbf{testing harness in TypeScript}, providing pre-configured mocks to simulate asynchronous payment callbacks and subscription tier transitions across test suites.}
+\resumeItem{Built an installable mixin \textbf{testing harness in TypeScript} (\texttt{suite.install(...)}), providing pre-configured mocks to simulate asynchronous payment callbacks and subscription tier transitions across test suites.}
 \resumeItemListEnd
 
 \resumeSubheading
 {AI Engineer Intern (Return Offer)}{Sept. 2025 -- Dec. 2025}
 {NetNow}{Toronto, ON}
 \resumeItemListStart
-\resumeItem{Architected an enterprise decision-making agent using \textbf{LangGraph} and \textbf{LangChain}, engineering custom state graphs that reduced decision-making time by \textbf{35\%}.}
+\resumeItem{Engineered custom \textbf{LangGraph/LangChain} state graphs for an automated decision-making agent, reducing end-to-end decision time by \textbf{35\%}.}
 \resumeItem{Engineered an automated evaluation pipeline utilizing an \textbf{LLM-as-a-judge} pattern to benchmark multi-step agent trajectories, cutting manual review workload by \textbf{60\%}.}
-\resumeItem{Deployed a Gemini-based document analysis pipeline on \textbf{GCP}, leveraging request batching and prompt caching to reduce latency by \textbf{50\%} while maintaining \textbf{95\%+} extraction accuracy.}
+\resumeItem{Deployed a Gemini document analysis pipeline on \textbf{GCP} using request batching and prompt caching, cutting latency by \textbf{50\%} while maintaining 95\%+ extraction accuracy.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -150,14 +150,14 @@
 {\textbf{\href{https://github.com/Ett05/ggrpo}{ggrpo}} $|$ \emph{PyTorch, Triton, CUDA, Python, Transformers, Docker}}{}
 \resumeItemListStart
 \resumeItem{Packaged an end-to-end Python library implementing Group Relative Policy Optimization (\textbf{GRPO}) in \textbf{PyTorch} to fine-tune 1.5B parameter LLMs on code reasoning tasks.}
-\resumeItem{Authored custom fused \textbf{Triton GPU kernels} with online Softmax tiling and activation recomputation, eliminating VRAM materialization of massive \textbf{$[B, S, V]$ logits} during rollout.}
+\resumeItem{Authored fused \textbf{Triton GPU kernels} with online Softmax tiling and activation recomputation to avoid materializing $[B, S, V]$ \texttt{log\_softmax} activations, achieving a \textbf{67\% VRAM cut (7.1 $\rightarrow$ 2.4 GB) and 2.96x speedup} over eager PyTorch on an A100.}
 \resumeItem{Built a custom \textbf{autograd Function} validated via \textbf{gradcheck} finite-difference tests, alongside a sandboxed subprocess execution environment for safe unit-test reward evaluation.}
 \resumeItemListEnd
 
 \resumeProjectHeading
 {\textbf{\href{https://github.com/Ett05/sde_app}{SDE Canvas}} $|$ \emph{Next.js, TypeScript, React Flow, Ollama, Docker}}{}
 \resumeItemListStart
-\resumeItem{Built a system design practice platform with a collaborative whiteboard and \textbf{LLM-graded test mode}}
+\resumeItem{Built a system design practice platform with a collaborative whiteboard and \textbf{LLM-graded test mode}.}
 \resumeItem{Engineered \textbf{topology-aware node analysis} by traversing upstream/downstream graph dependencies and injecting the full context chain into the LLM before inference.}
 \resumeItem{Designed an \textbf{agentic architecture generation pipeline} using structured tool-use output to autonomously construct system diagrams from natural language prompts.}
 \resumeItemListEnd
