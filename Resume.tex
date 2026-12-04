@@ -150,7 +150,7 @@
 {\textbf{\href{https://github.com/Ett05/ggrpo}{ggrpo}} $|$ \emph{PyTorch, Triton, CUDA, Python, Transformers, Docker}}{}
 \resumeItemListStart
 \resumeItem{Packaged an end-to-end Python library implementing Group Relative Policy Optimization (\textbf{GRPO}) in \textbf{PyTorch} to fine-tune 1.5B parameter LLMs on code reasoning tasks.}
-\resumeItem{Authored fused \textbf{Triton GPU kernels} with online Softmax tiling and activation recomputation to avoid materializing $[B, S, V]$ \texttt{log\_softmax} activations, achieving a \textbf{67\% VRAM cut (7.1 $\rightarrow$ 2.4 GB) and 2.96x speedup} over eager PyTorch on an A100.}
+\resumeItem{Authored fused \textbf{Triton GPU kernels} with online Softmax tiling and activation recomputation, cutting peak loss VRAM by \textbf{67\% (7.1 to 2.4 GB)} and achieving a \textbf{2.96x speedup} over eager PyTorch on an A100.}
 \resumeItem{Built a custom \textbf{autograd Function} validated via \textbf{gradcheck} finite-difference tests, alongside a sandboxed subprocess execution environment for safe unit-test reward evaluation.}
 \resumeItemListEnd
 
