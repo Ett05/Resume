@@ -150,15 +150,15 @@
 {\textbf{\href{https://github.com/Ett05/ggrpo}{ggrpo}} $|$ \emph{PyTorch, Triton, CUDA, Python, Transformers, Docker}}{}
 \resumeItemListStart
 \resumeItem{Packaged an end-to-end Python library implementing Group Relative Policy Optimization (\textbf{GRPO}) in \textbf{PyTorch} to fine-tune 1.5B parameter LLMs on code reasoning tasks.}
-\resumeItem{Authored fused \textbf{Triton GPU kernels} with online Softmax tiling and activation recomputation to avoid materializing $[B, S, V]$ \texttt{log\_softmax} activations, achieving a \textbf{67\% VRAM cut (7.1 $\rightarrow$ 2.4 GB) and 2.96x speedup} over eager PyTorch on an A100.}
+\resumeItem{Authored fused \textbf{Triton GPU kernels} with online Softmax tiling and activation recomputation, cutting peak loss VRAM by \textbf{67\% (7.1 to 2.4 GB)} and achieving a \textbf{2.96x speedup} over eager PyTorch on an A100.}
 \resumeItem{Built a custom \textbf{autograd Function} validated via \textbf{gradcheck} finite-difference tests, alongside a sandboxed subprocess execution environment for safe unit-test reward evaluation.}
 \resumeItemListEnd
 
 \resumeProjectHeading
 {\textbf{\href{https://github.com/Ett05/functional_ml}{FunctionalML}} $|$ \emph{Haskell, C99, ARM64 NEON, Clang, FFI}}{}
 \resumeItemListStart
-\resumeItem{Engineered a purely functional ML and autograd library in \textbf{Haskell} with forward-mode dual numbers, reverse-mode \texttt{TapeM} DAG backpropagation, and compile-time shape-safe \textbf{DataKinds/GADTs} tensors.}
-\resumeItem{Built an EDSL-to-\textbf{C99/ARM64 NEON} kernel compiler (\texttt{clang -O3}) with zero-copy \texttt{ForeignPtr} FFI and lock-free 8-thread parallelism, beating \texttt{torch.compile} by \textbf{1.8x--6.1x} on \texttt{vmap(valueAndGrad)}.}
+\resumeItem{Engineered a purely functional ML and autograd library in \textbf{Haskell} with forward-mode dual numbers, reverse-mode TapeM DAG backpropagation, and compile-time shape-safe \textbf{DataKinds/GADTs} tensors.}
+\resumeItem{Built an EDSL-to-\textbf{C99/ARM64 NEON} kernel compiler (clang -O3) with zero-copy ForeignPtr FFI and lock-free 8-thread parallelism, beating torch.compile by \textbf{1.8x--6.1x} on vmap(valueAndGrad).}
 \resumeItem{Compiled an end-to-end \textbf{TinyGPT Transformer} (RMSNorm, Causal MHA, KV-Cache, fused NEON AdamW) to C99/Accelerate, matching PyTorch autograd across 111K parameters (\textbf{2.98e-8 max diff}).}
 \resumeItemListEnd
 \resumeSubHeadingListEnd
